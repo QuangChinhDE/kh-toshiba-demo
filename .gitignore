@@ -1,0 +1,13 @@
+node_modules
+.next
+.next-dev-*.log
+out
+coverage
+.env
+.env.*
+.env copy.example
+!.env.example
+.serena
+tests/*.xlsx
+*.tsbuildinfo
+dist
