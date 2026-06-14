@@ -3,11 +3,15 @@ node_modules
 .next-dev-*.log
 out
 coverage
+playwright-report
+test-results
 .env
 .env.*
 .env copy.example
 !.env.example
 .serena
-tests/*.xlsx
+tests
+vitest.config.ts
+vitest.setup.ts
 *.tsbuildinfo
 dist

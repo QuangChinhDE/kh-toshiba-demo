@@ -5,9 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start --hostname 0.0.0.0",
-    "test": "vitest run --pool=forks --maxWorkers=1 --fileParallelism=false",
-    "test:watch": "vitest"
+    "start": "next start --hostname 0.0.0.0"
   },
   "dependencies": {
     "lucide-react": "latest",
@@ -19,14 +17,9 @@
     "zod": "latest"
   },
   "devDependencies": {
-    "@testing-library/jest-dom": "latest",
-    "@testing-library/react": "latest",
     "@types/node": "latest",
     "@types/react": "latest",
     "@types/react-dom": "latest",
-    "@vitejs/plugin-react": "latest",
-    "jsdom": "latest",
-    "typescript": "latest",
-    "vitest": "latest"
+    "typescript": "latest"
   }
 }

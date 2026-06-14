@@ -501,14 +501,18 @@ button:focus-visible {
 }
 
 .previewContent {
+  display: flex;
+  flex-direction: column;
   flex: 1;
   min-height: 0;
   overflow: hidden;
 }
 
 .tableWrap {
+  flex: 1;
   max-height: none;
   min-height: 0;
+  height: 100%;
   overflow: auto;
   border: 1px solid var(--line);
   border-radius: 8px;

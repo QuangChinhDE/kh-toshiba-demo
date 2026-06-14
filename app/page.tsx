@@ -26,6 +26,8 @@ import {
   STANDARD_EXPORT_SHEET_NAME
 } from "@/lib/standard-export";
 
+const PREVIEW_ROW_LIMIT = 15;
+
 type Notice = {
   type: "info" | "success" | "error";
   text: string;
@@ -96,7 +98,7 @@ export default function Home() {
     return transformRows(selectedSheet.rows, mapping);
   }, [mapping, selectedSheet]);
 
-  const previewRows = transformResult?.rows.slice(0, 20) ?? [];
+  const previewRows = transformResult?.rows.slice(0, PREVIEW_ROW_LIMIT) ?? [];
   const selectedOpenAiModel =
     openAiModel === CUSTOM_MODEL_OPTION ? customOpenAiModel.trim() : openAiModel;
   const canAnalyze = Boolean(
@@ -655,8 +657,8 @@ export default function Home() {
                   <h2>Output preview</h2>
                 </div>
                 {transformResult ? (
-                  <span className="countPill">
-                    {previewRows.length}/{transformResult.rows.length}
+                  <span className="countPill" title={`Showing first ${PREVIEW_ROW_LIMIT} rows`}>
+                    {previewRows.length}/{transformResult.rows.length} rows
                   </span>
                 ) : null}
               </div>
